@@ -21,6 +21,9 @@ Slides, solutions and demo code are added after each class meets.
 | 9 | Mon Feb 1 | DNS | KR 2.4 | [Handout](handouts/cs340-lesson09-handout.pdf) |
 | 10 | Tue Feb 2 | HTTP and the iterative server | KR 2.2.1–2.2.3 | [Handout](handouts/cs340-lesson10-handout.pdf) |
 | 11 | Thu Feb 4 | The fork-per-connection server | none | [Handout](handouts/cs340-lesson11-handout.pdf) |
+| 12 | Mon Feb 8 | Threads and interleavings | OSTEP 26 | [Handout](handouts/cs340-lesson12-handout.pdf) |
+| 13 | Tue Feb 9 | The pthread API | OSTEP 27.1–27.3, 27.5 | [Handout](handouts/cs340-lesson13-handout.pdf) |
+| 14 | Thu Feb 11 | Locks and mutual exclusion | OSTEP 28.1–28.6 | [Handout](handouts/cs340-lesson14-handout.pdf) |
 
 ## Problem sets
 
