@@ -20,6 +20,8 @@ Slides, solutions and demo code are added after each class meets.
 
 | Problem set | Released | Due | Materials |
 |---|---|---|---|
-| 1. Processes and System Calls | Thu Jan 14 | Mon Jan 25 | [Statement (PDF)](problem-sets/cs340-ps1/cs340-ps1.pdf), [starter files (zip)](problem-sets/cs340-ps1/cs340-ps1-starter.zip) |
+| 1. Processes and System Calls | Thu Jan 14 | Mon Jan 25 | posted on release |
 
-The starter files can also be read here: [`pipestat.c`](problem-sets/cs340-ps1/pipestat.c), [`capture_review.c`](problem-sets/cs340-ps1/capture_review.c) and the [`Makefile`](problem-sets/cs340-ps1/Makefile). They need Linux, with `gcc` and `make`.
+## License
+
+The handouts, slides, solution sheets and problem statements are licensed under [CC BY-SA 4.0](LICENSE). The code is licensed under the [MIT License](LICENSE-CODE).
