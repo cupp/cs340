@@ -35,6 +35,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 23 | Mon Mar 15 | Readers and writers | OSTEP 31.5 | posted after class |
 | 24 | Tue Mar 16 | Philosophers and barriers | OSTEP 31.6 | posted after class |
 | 25 | Thu Mar 18 | Implementing semaphores | OSTEP 31.8 | posted after class |
+| 26 | Mon Mar 22 | The thread-pool server | none | posted after class |
+| 27 | Tue Mar 23 | Atomicity and order violations | OSTEP 32.1–32.2 | posted after class |
+| 28 | Thu Mar 25 | Deadlock | OSTEP 32.3 | posted after class |
 
 ## Problem sets
 
@@ -43,6 +46,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 1. Processes and System Calls | Thu Jan 14 | Mon Jan 25 | posted on release |
 | 2. Sockets, DNS, Threads and Locks | Tue Feb 2 | Tue Feb 16 | posted on release |
 | 3. Semaphores: Invariants and Classic Problems | Thu Feb 25 | Mon Mar 22 | posted on release |
+| 4. Concurrency Bugs and Code Review | Tue Mar 23 | Mon Apr 5 | posted on release |
 
 ## Server project
 
