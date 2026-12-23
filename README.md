@@ -32,6 +32,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 20 | Mon Mar 8 | Semaphores | OSTEP 31.1 | posted after class |
 | 21 | Tue Mar 9 | Semaphores as locks and for ordering | OSTEP 31.2, 31.3, 31.7 | posted after class |
 | 22 | Thu Mar 11 | The bounded buffer with semaphores | OSTEP 31.4 | posted after class |
+| 23 | Mon Mar 15 | Readers and writers | OSTEP 31.5 | posted after class |
+| 24 | Tue Mar 16 | Philosophers and barriers | OSTEP 31.6 | posted after class |
+| 25 | Thu Mar 18 | Implementing semaphores | OSTEP 31.8 | posted after class |
 
 ## Problem sets
 
@@ -47,6 +50,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 |---|---|---|---|
 | 1. One Client, Then Many | Tue Jan 26 | Thu Feb 11 | posted on release |
 | 2. A Thread for Each Client | Thu Feb 18 | Thu Feb 25 | posted on release |
+| 3. A Thread Pool | Thu Mar 18 | Thu Apr 1 | posted on release |
 
 ## License
 
