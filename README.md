@@ -18,12 +18,16 @@ Slides, solutions and demo code are added after each class meets.
 | 6 | Mon Jan 25 | Tool lab: `gdb`, `make` and `strace` | none | [Handout](handouts/cs340-lesson06-handout.pdf), [lab files](code/cs340-lesson06-lab) |
 | 7 | Tue Jan 26 | Client–server and the socket API | KR 2.1; 2.6.2 (9e) or 2.7.2 (8e) | [Handout](handouts/cs340-lesson07-handout.pdf) |
 | 8 | Thu Jan 28 | TCP and UDP; ports and connections | KR 2.1.3, 2.1.4, 3.1–3.3 | [Handout](handouts/cs340-lesson08-handout.pdf) |
+| 9 | Mon Feb 1 | DNS | KR 2.4 | [Handout](handouts/cs340-lesson09-handout.pdf) |
+| 10 | Tue Feb 2 | HTTP and the iterative server | KR 2.2.1–2.2.3 | [Handout](handouts/cs340-lesson10-handout.pdf) |
+| 11 | Thu Feb 4 | The fork-per-connection server | none | [Handout](handouts/cs340-lesson11-handout.pdf) |
 
 ## Problem sets
 
 | Problem set | Released | Due | Materials |
 |---|---|---|---|
 | 1. Processes and System Calls | Thu Jan 14 | Mon Jan 25 | posted on release |
+| 2. Sockets, DNS, Threads and Locks | Tue Feb 2 | Tue Feb 16 | posted on release |
 
 ## Server project
 
