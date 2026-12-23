@@ -1,0 +1,3 @@
+the shell forks the child and the child runs the program
+straightforwardly
+the shell waits
