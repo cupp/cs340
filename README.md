@@ -41,6 +41,8 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 29 | Mon Mar 29 | Tools that find bugs | none | posted after class |
 | 30 | Tue Mar 30 | Events, with `select` and `poll` | OSTEP 33.1–33.5 | posted after class |
 | 31 | Thu Apr 1 | epoll and non-blocking I/O | OSTEP 33.6–33.9 | posted after class |
+| 32 | Mon Apr 5 | The event-driven server | none | posted after class |
+| 33 | Thu Apr 8 | Benchmark lab: five servers | none | posted after class |
 
 ## Problem sets
 
@@ -50,6 +52,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 2. Sockets, DNS, Threads and Locks | Tue Feb 2 | Tue Feb 16 | posted on release |
 | 3. Semaphores: Invariants and Classic Problems | Thu Feb 25 | Mon Mar 22 | posted on release |
 | 4. Concurrency Bugs and Code Review | Tue Mar 23 | Mon Apr 5 | posted on release |
+| 5. Events and Reliable Data Transfer | Mon Apr 5 | Thu Apr 22 | posted on release |
 
 ## Server project
 
@@ -58,6 +61,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 1. One Client, Then Many | Tue Jan 26 | Thu Feb 11 | posted on release |
 | 2. A Thread for Each Client | Thu Feb 18 | Thu Feb 25 | posted on release |
 | 3. A Thread Pool | Thu Mar 18 | Thu Apr 1 | posted on release |
+| 4. One Thread for Everybody | Mon Apr 5 | Thu Apr 15 | posted on release |
 
 ## License
 
