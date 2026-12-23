@@ -27,6 +27,8 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 15 | Mon Feb 15 | Implementing locks | OSTEP 28.7–28.16 | posted after class |
 | 16 | Tue Feb 16 | Lock-based data structures | OSTEP 29 | posted after class |
 | 17 | Thu Feb 18 | The thread-per-connection server | none | posted after class |
+| 18 | Tue Feb 23 | Condition variables | OSTEP 30.1 | posted after class |
+| 19 | Thu Feb 25 | Producer–consumer with condition variables | OSTEP 30.2–30.3 | posted after class |
 
 ## Problem sets
 
@@ -34,6 +36,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 |---|---|---|---|
 | 1. Processes and System Calls | Thu Jan 14 | Mon Jan 25 | posted on release |
 | 2. Sockets, DNS, Threads and Locks | Tue Feb 2 | Tue Feb 16 | posted on release |
+| 3. Semaphores: Invariants and Classic Problems | Thu Feb 25 | Mon Mar 22 | posted on release |
 
 ## Server project
 
