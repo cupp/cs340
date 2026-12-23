@@ -24,6 +24,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 12 | Mon Feb 8 | Threads and interleavings | OSTEP 26 | posted after class |
 | 13 | Tue Feb 9 | The pthread API | OSTEP 27.1–27.3, 27.5 | posted after class |
 | 14 | Thu Feb 11 | Locks and mutual exclusion | OSTEP 28.1–28.6 | posted after class |
+| 15 | Mon Feb 15 | Implementing locks | OSTEP 28.7–28.16 | posted after class |
+| 16 | Tue Feb 16 | Lock-based data structures | OSTEP 29 | posted after class |
+| 17 | Thu Feb 18 | The thread-per-connection server | none | posted after class |
 
 ## Problem sets
 
@@ -37,6 +40,7 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | Milestone | Released | Due | Materials |
 |---|---|---|---|
 | 1. One Client, Then Many | Tue Jan 26 | Thu Feb 11 | posted on release |
+| 2. A Thread for Each Client | Thu Feb 18 | Thu Feb 25 | posted on release |
 
 ## License
 
