@@ -29,6 +29,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 17 | Thu Feb 18 | The thread-per-connection server | none | posted after class |
 | 18 | Tue Feb 23 | Condition variables | OSTEP 30.1 | posted after class |
 | 19 | Thu Feb 25 | Producer–consumer with condition variables | OSTEP 30.2–30.3 | posted after class |
+| 20 | Mon Mar 8 | Semaphores | OSTEP 31.1 | posted after class |
+| 21 | Tue Mar 9 | Semaphores as locks and for ordering | OSTEP 31.2, 31.3, 31.7 | posted after class |
+| 22 | Thu Mar 11 | The bounded buffer with semaphores | OSTEP 31.4 | posted after class |
 
 ## Problem sets
 
