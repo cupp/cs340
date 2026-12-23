@@ -38,6 +38,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 26 | Mon Mar 22 | The thread-pool server | none | posted after class |
 | 27 | Tue Mar 23 | Atomicity and order violations | OSTEP 32.1–32.2 | posted after class |
 | 28 | Thu Mar 25 | Deadlock | OSTEP 32.3 | posted after class |
+| 29 | Mon Mar 29 | Tools that find bugs | none | posted after class |
+| 30 | Tue Mar 30 | Events, with `select` and `poll` | OSTEP 33.1–33.5 | posted after class |
+| 31 | Thu Apr 1 | epoll and non-blocking I/O | OSTEP 33.6–33.9 | posted after class |
 
 ## Problem sets
 
