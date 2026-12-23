@@ -1,6 +1,6 @@
 # Concurrent Processing Lesson 7 handout: Client–server and the socket API
 
-Reading: Kurose and Ross 2.1 and 2.7.2 (their code is Python; ours is C). *Beej's Guide to Network Programming*, chapters 5 and 6, has the C. Work with a partner on paper.
+Reading: Kurose and Ross, 9th edition 2.1 and 2.6.2, or 8th edition 2.1 and 2.7.2 (their code is Python; ours is C). *Beej's Guide to Network Programming*, chapters 5 and 6, has the C. Work with a partner on paper.
 
 **Server Milestone 1 is released today** and is due Thu Feb 11.
 

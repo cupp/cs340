@@ -1,6 +1,6 @@
 # Concurrent Processing Lesson 8 handout: TCP and UDP; ports and connections
 
-Reading: Kurose and Ross 2.1.3, 2.1.4 and 3.1 to 3.3. Work with a partner on paper. Talk through each step before you write it down.
+Reading: Kurose and Ross 2.1.3, 2.1.4 and 3.1 to 3.3 (the same sections in the 9th and 8th editions). Work with a partner on paper. Talk through each step before you write it down.
 
 ## Warm-up (on your own, 3 minutes)
 
