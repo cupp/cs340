@@ -6,24 +6,24 @@ The main text is [*Operating Systems: Three Easy Pieces*](https://pages.cs.wisc.
 
 ## Lessons
 
-Slides, solutions and demo code are added after each class meets.
+Handouts are given out on paper in class. A PDF of each one is added after class, with the slides, solutions and demo code.
 
 | Lesson | Date | Topic | Reading | Materials |
 |---|---|---|---|---|
-| 1 | Mon Jan 11 | The process abstraction | OSTEP 4 | [Handout](handouts/lesson1-handout.pdf) |
-| 2 | Tue Jan 12 | Process API: `fork`, `exec` and `wait` | OSTEP 5 | [Handout](handouts/lesson2-handout.pdf) |
-| 3 | Thu Jan 14 | File descriptors, pipes and signals | OSTEP 5 | [Handout](handouts/lesson3-handout.pdf) |
-| 4 | Tue Jan 19 | System calls and traps | OSTEP 6, through 6.2 | [Handout](handouts/cs340-lesson04-handout.pdf) |
-| 5 | Thu Jan 21 | Context switches and timer interrupts | OSTEP 6, from 6.3 to the end | [Handout](handouts/cs340-lesson05-handout.pdf) |
-| 6 | Mon Jan 25 | Tool lab: `gdb`, `make` and `strace` | none | [Handout](handouts/cs340-lesson06-handout.pdf), [lab files](code/cs340-lesson06-lab) |
-| 7 | Tue Jan 26 | Client–server and the socket API | KR 2.1; 2.6.2 (9e) or 2.7.2 (8e) | [Handout](handouts/cs340-lesson07-handout.pdf) |
-| 8 | Thu Jan 28 | TCP and UDP; ports and connections | KR 2.1.3, 2.1.4, 3.1–3.3 | [Handout](handouts/cs340-lesson08-handout.pdf) |
-| 9 | Mon Feb 1 | DNS | KR 2.4 | [Handout](handouts/cs340-lesson09-handout.pdf) |
-| 10 | Tue Feb 2 | HTTP and the iterative server | KR 2.2.1–2.2.3 | [Handout](handouts/cs340-lesson10-handout.pdf) |
-| 11 | Thu Feb 4 | The fork-per-connection server | none | [Handout](handouts/cs340-lesson11-handout.pdf) |
-| 12 | Mon Feb 8 | Threads and interleavings | OSTEP 26 | [Handout](handouts/cs340-lesson12-handout.pdf) |
-| 13 | Tue Feb 9 | The pthread API | OSTEP 27.1–27.3, 27.5 | [Handout](handouts/cs340-lesson13-handout.pdf) |
-| 14 | Thu Feb 11 | Locks and mutual exclusion | OSTEP 28.1–28.6 | [Handout](handouts/cs340-lesson14-handout.pdf) |
+| 1 | Mon Jan 11 | The process abstraction | OSTEP 4 | posted after class |
+| 2 | Tue Jan 12 | Process API: `fork`, `exec` and `wait` | OSTEP 5 | posted after class |
+| 3 | Thu Jan 14 | File descriptors, pipes and signals | OSTEP 5 | posted after class |
+| 4 | Tue Jan 19 | System calls and traps | OSTEP 6, through 6.2 | posted after class |
+| 5 | Thu Jan 21 | Context switches and timer interrupts | OSTEP 6, from 6.3 to the end | posted after class |
+| 6 | Mon Jan 25 | Tool lab: `gdb`, `make` and `strace` | none | [lab files](code/cs340-lesson06-lab) |
+| 7 | Tue Jan 26 | Client–server and the socket API | KR 2.1; 2.6.2 (9e) or 2.7.2 (8e) | posted after class |
+| 8 | Thu Jan 28 | TCP and UDP; ports and connections | KR 2.1.3, 2.1.4, 3.1–3.3 | posted after class |
+| 9 | Mon Feb 1 | DNS | KR 2.4 | posted after class |
+| 10 | Tue Feb 2 | HTTP and the iterative server | KR 2.2.1–2.2.3 | posted after class |
+| 11 | Thu Feb 4 | The fork-per-connection server | none | posted after class |
+| 12 | Mon Feb 8 | Threads and interleavings | OSTEP 26 | posted after class |
+| 13 | Tue Feb 9 | The pthread API | OSTEP 27.1–27.3, 27.5 | posted after class |
+| 14 | Thu Feb 11 | Locks and mutual exclusion | OSTEP 28.1–28.6 | posted after class |
 
 ## Problem sets
 
