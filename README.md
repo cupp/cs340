@@ -46,6 +46,9 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 | 34 | Mon Apr 12 | Reliable data transfer: the problem and state machines | KR 3.4, up to rdt2.0 in 3.4.1 | posted after class |
 | 35 | Tue Apr 13 | Stop-and-wait | KR 3.4.1, from rdt2.1 on; 3.4.2 | posted after class |
 | 36 | Thu Apr 15 | Go-back-N | KR 3.4.3 | posted after class |
+| 37 | Mon Apr 19 | Selective repeat, and how TCP does it | KR 3.4.4, 3.5.4 | posted after class |
+| 38 | Tue Apr 20 | Project demos | none | posted after class |
+| 39 | Thu Apr 22 | Final review, and a look at Operating Systems | none | posted after class |
 
 ## Problem sets
 
